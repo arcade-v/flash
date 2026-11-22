@@ -1,182 +1,155 @@
 <!DOCTYPE html>
-<html lang="en">
-  <base href="https://cdn.jsdelivr.net/gh/arcade-v/flash/road_of_the_dead/">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>really cool flash game </title>
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: black;
-      overflow: hidden;
-      height: 100%;
-      width: 100%;
-    }
-    #flash-container {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      background: black;
-    }
-    ruffle-player {
-      width: 100%;
-      height: 100%;
-      background: black;
-      display: block;
-    }
-    #loading-text {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      color: #fff;
-      font-family: Arial, sans-serif;
-      font-size: 24px;
-      text-align: center;
-      z-index: 1000;
-    }
-  </style>
-  <script src="https://cdn.jsdelivr.net/gh/arcade-v/flash@main/ruffle/ruffle.js"></script>
-</head>
-<body>
-  <div id="loading-text">Loading game... 0%</div>
-  <div id="flash-container"></div>
-  <script>
-    const container = document.getElementById("flash-container");
-    const loadingText = document.getElementById("loading-text");
-
-    function mergeSWFParts(fileParts) {
-      return new Promise((resolve, reject) => {
-        let buffers = [];
-        let totalSize = 0;
-        let loadedSize = 0;
-
-        function updateProgress() {
-          if (totalSize > 0) {
-            const pct = Math.round((loadedSize / totalSize) * 100);
-            if (loadingText) {
-              loadingText.textContent = `Loading game... ${pct}%`;
-            }
-          }
-        }
-
-        function fetchPart(i) {
-          if (i >= fileParts.length) {
-            if (loadingText) {
-              loadingText.textContent = 'Merging files...';
-            }
-            let mergedBlob = new Blob(buffers, { type: 'application/x-shockwave-flash' });
-            let mergedUrl = URL.createObjectURL(mergedBlob);
-            resolve(mergedUrl);
-            return;
-          }
-
-          fetch(fileParts[i])
-            .then(response => {
-              if (!response.ok) {
-                throw new Error(`Failed to load ${fileParts[i]}: ${response.status}`);
-              }
-              const contentLength = response.headers.get('content-length');
-              if (contentLength) {
-                totalSize += parseInt(contentLength);
-              }
-              return response.arrayBuffer();
-            })
-            .then(data => {
-              buffers.push(data);
-              loadedSize += data.byteLength;
-              updateProgress();
-              fetchPart(i + 1);
-            })
-            .catch(reject);
-        }
-
-        fetchPart(0);
-      });
-    }
-
-    function getSWFParts(baseFile, start, end) {
-      let arr = [];
-      for (let i = start; i <= end; i++) {
-        arr.push(`${baseFile}.part${i}`);
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      * {
+        box-sizing: border-box;
       }
-      return arr;
-    }
 
-    function resizeGame() {
-      const windowWidth = window.innerWidth;
-      const windowHeight = window.innerHeight;
-      const aspectRatio = 4 / 3;
-      let width = Math.floor(windowWidth);
-      let height = Math.floor(windowWidth / aspectRatio);
-      if (height > windowHeight) {
-        height = Math.floor(windowHeight);
-        width = Math.floor(height * aspectRatio);
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent;
       }
-      container.style.width = `${width}px`;
-      container.style.height = `${height}px`;
-    }
 
-    window.addEventListener("resize", resizeGame);
+      #ruffle {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
 
-    window.addEventListener("DOMContentLoaded", () => {
-      resizeGame();
-      
-      console.log('Starting SWF merge...');
-      
-      const swfParts = getSWFParts('19DV5riduLE56J.swf', 1, 2); 
-      
-      const useSingleFile = false; 
-      const singleFileUrl = "19DV5riduLE56J.swf";
+      #player {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        overflow: hidden;
+      }
 
-      const loadPromise = useSingleFile 
-        ? Promise.resolve(singleFileUrl)
-        : mergeSWFParts(swfParts);
+      #error {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 20px;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="/js/main.js"></script>
+    <div id="ruffle"></div>
+    <div id="error"></div>
+    <script>
+      const ruffleSources = ["https://cdn.jsdelivr.net/gh/arcade-v/flash@main/ruffle/ruffle.js", "https://fastly.jsdelivr.net/gh/arcade-v/flash@main/ruffle/ruffle.js", "https://gcore.jsdelivr.net/gh/arcade-v/flash@main/ruffle/ruffle.js", "https://testingcf.jsdelivr.net/gh/arcade-v/flash@main/ruffle/ruffle.js", "https://raw.githubusercontent.com/arcade-v/flash/main/ruffle/ruffle.js", "https://raw.githack.com/arcade-v/flash/main/ruffle/ruffle.js", "https://cdn.statically.io/gh/arcade-v/flash@main/ruffle/ruffle.js"];
+      const swfSources = ["https://cdn.jsdelivr.net/gh/arcade-v/flash@main/road_of_the_dead/19DV5riduLE56J.swf", "https://fastly.jsdelivr.net/gh/arcade-v/flash@main/road_of_the_dead/19DV5riduLE56J.swf", "https://gcore.jsdelivr.net/gh/arcade-v/flash@main/road_of_the_dead/19DV5riduLE56J.swf", "https://testingcf.jsdelivr.net/gh/arcade-v/flash@main/road_of_the_dead/19DV5riduLE56J.swf", "https://raw.githubusercontent.com/arcade-v/flash/main/road_of_the_dead/19DV5riduLE56J.swf", "https://raw.githack.com/arcade-v/flash/main/road_of_the_dead/19DV5riduLE56J.swf", "https://cdn.statically.io/gh/arcade-v/flash@main/road_of_the_dead/19DV5riduLE56J.swf"];
+      const swfPartCount = (2);
+      let ruffleIndex = 0;
+      let swfIndex = 0;
+      let player;
+      let swfBlobURL;
 
-      loadPromise
-        .then(swfUrl => {
-          console.log('SWF ready, loading into Ruffle...');
-          if (loadingText) {
-            loadingText.textContent = 'Starting game...';
-          }
-
-          const ruffle = window.RufflePlayer?.newest() || window.RufflePlayer?.createPlayer();
-          if (ruffle && container) {
-            const player = ruffle.createPlayer();
-            player.style.width = "100%";
-            player.style.height = "100%";
-            player.style.background = "black";
-            container.appendChild(player);
-            
-            player.load(swfUrl).then(() => {
-              console.log('Game loaded successfully');
-              if (loadingText) {
-                loadingText.remove();
-              }
-            }).catch(err => {
-              console.error('Ruffle load error:', err);
-              if (loadingText) {
-                loadingText.textContent = 'Error loading game: ' + err.message;
-              }
-            });
+      function showError(message) {
+        document.getElementById("error").textContent = message;
+      }
+      // Load Ruffle with fallback
+      function loadRuffle() {
+        if (ruffleIndex >= ruffleSources.length) {
+          showError("Unable to load Ruffle. All sources failed.");
+          return;
+        }
+        const url = ruffleSources[ruffleIndex++];
+        const script = document.createElement("script");
+        script.src = url;
+        script.onload = () => {
+          if (window.RufflePlayer?.newest) {
+            initializeRuffle();
           } else {
-            console.error('Ruffle not available');
-            if (loadingText) {
-              loadingText.textContent = "Ruffle failed to load.";
+            loadRuffle();
+          }
+        };
+        script.onerror = () => {
+          console.warn("Ruffle source failed:", url);
+          loadRuffle();
+        };
+        document.head.appendChild(script);
+      }
+      // Initialize Ruffle
+      function initializeRuffle() {
+        try {
+          const ruffle = window.RufflePlayer.newest();
+          player = ruffle.createPlayer();
+          player.id = "player";
+          player.style.width = "100%";
+          player.style.height = "100%";
+          document.getElementById("ruffle").appendChild(player);
+          loadSWF();
+        } catch (error) {
+          showError("Failed to initialize Ruffle: " + error.message);
+        }
+      }
+      async function loadSWF() {
+        if (swfIndex >= swfSources.length) {
+          showError("Unable to load SWF. All sources failed.");
+          return;
+        }
+        const baseURL = swfSources[swfIndex++];
+        try {
+          console.log("Trying split SWF source:", baseURL);
+          const parts = [];
+          // Load all split files
+          for (let i = 1; i <= swfPartCount; i++) {
+            const url = baseURL + ".part" + i;
+            const response = await fetch(url, {
+              cache: "no-store"
+            });
+            if (!response.ok) {
+              throw new Error("HTTP " + response.status + ": " + url);
             }
+            const buffer = await response.arrayBuffer();
+            if (!buffer.byteLength) {
+              throw new Error("Empty split file: " + url);
+            }
+            parts.push(buffer);
+            console.log(`Loaded SWF part ${i}/${swfPartCount}`);
           }
-        })
-        .catch(err => {
-          console.error('SWF merge error:', err);
-          if (loadingText) {
-            loadingText.textContent = 'Error loading game files: ' + err.message;
+          // Reconstruct SWF
+          const blob = new Blob(parts, {
+            type: "application/x-shockwave-flash"
+          });
+          // Validate SWF signature
+          const header = await blob.slice(0, 3).text();
+          if (!["FWS", "CWS", "ZWS"].includes(header)) {
+            throw new Error("Invalid reconstructed SWF signature");
           }
-        });
-    });
-  </script>
-</body>
+          // Revoke previous Blob URL
+          if (swfBlobURL) {
+            URL.revokeObjectURL(swfBlobURL);
+          }
+          swfBlobURL = URL.createObjectURL(blob);
+          await player.load(swfBlobURL);
+          console.log("SWF loaded successfully:", baseURL);
+        } catch (error) {
+          console.warn("SWF source failed:", baseURL, error);
+          loadSWF();
+        }
+      }
+      loadRuffle();
+    </script>
+  </body>
 </html>
