@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent !important;
+        background-color: transparent !important;
+    }
+
+    #ruffle,
+    #player,
+    ruffle-player,
+    ruffle-embed,
+    ruffle-object {
+        background: transparent !important;
+        background-color: transparent !important;
+    }
+
+    #ruffle {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #player {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        overflow: hidden;
+        background: transparent !important;
+    }
+
+    #error {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 20px;
+        pointer-events: none;
+        background: transparent !important;
+    }
+    </style>
+</head>
+
+<body>
+    <div id="ruffle"></div>
+    <div id="error"></div>
+
+    <script>
+    const FALLBACK_TIMEOUT = 12000;
+
+    const ruffleSources = [
+        "https://cdn.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://fastly.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://gcore.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://testingcf.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://originfastly.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://jsdelivr.b-cdn.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://quantil.jsdelivr.net/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://raw.githubusercontent.com/arcade-v/flash/main/ruffle/ruffle.js",
+        "https://raw.githack.com/arcade-v/flash/main/ruffle/ruffle.js",
+        "https://rawcdn.githack.com/arcade-v/flash/main/ruffle/ruffle.js",
+        "https://raw.esm.sh/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://esm.sh/gh/arcade-v/flash/ruffle/ruffle.js",
+        "https://cdn.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://fastly.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://gcore.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://quantil.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://originfastly.jsdelivr.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://jsdelivr.b-cdn.net/npm/@ruffle-rs/ruffle/ruffle.js",
+        "https://unpkg.com/@ruffle-rs/ruffle/ruffle.js",
+        "https://raw.esm.sh/@ruffle-rs/ruffle/ruffle.js",
+        "https://esm.sh/@ruffle-rs/ruffle/ruffle.js",
+        "https://gh.llkk.cc/https://github.com/arcade-v/flash/blob/main/ruffle/ruffle.js",
+        "https://git.yylx.win/https://github.com/arcade-v/flash/blob/main/ruffle/ruffle.js",
+        "https://fastgit.cc/https://github.com/arcade-v/flash/blob/main/ruffle/ruffle.js",
+        "https://cdn.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://fastly.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://gcore.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://testingcf.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://originfastly.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://jsdelivr.b-cdn.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://quantil.jsdelivr.net/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://raw.githubusercontent.com/SJRNoodles/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://raw.githack.com/SJRNoodles/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://rawcdn.githack.com/SJRNoodles/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://raw.esm.sh/gh/SJRNoodles/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://git.yylx.win/https://github.com/SJRNoodles/Flash-Game-Archive/blob/main/ruffle/ruffle.js",
+        "https://fastgit.cc/https://github.com/SJRNoodles/Flash-Game-Archive/blob/main/ruffle/ruffle.js",
+        "https://cdn.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://fastly.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://gcore.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://testingcf.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://originfastly.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://jsdelivr.b-cdn.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://quantil.jsdelivr.net/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://raw.githubusercontent.com/gyuefh/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://raw.githack.com/gyuefh/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://rawcdn.githack.com/gyuefh/Flash-Game-Archive/master/ruffle/ruffle.js",
+        "https://raw.esm.sh/gh/gyuefh/Flash-Game-Archive/ruffle/ruffle.js",
+        "https://git.yylx.win/https://github.com/gyuefh/Flash-Game-Archive/blob/main/ruffle/ruffle.js",
+        "https://fastgit.cc/https://github.com/gyuefh/Flash-Game-Archive/blob/main/ruffle/ruffle.js",
+        "https://cdn.statically.io/gh/arcade-v/flash/ruffle/ruffle.js"
+    ];
+
+    const swfPath = "bad_ice_cream/content.swf";
+
+    const swfRepos = [
+        "arcade_v_games_ruffle",
+        "arcade_v_games_ruffle_2",
+        "arcade_v_games_ruffle_3",
+        "arcade_v_games_ruffle_4",
+        "arcade_v_games_ruffle_5"
+    ];
+
+    const swfSources = [
+        "https://cdn.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://fastly.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://gcore.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://testingcf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://originfastlycf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://quantil.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://jsdelivr.b-cdn.net/gh/arcade-v/flash/" + swfPath,
+
+        ...swfRepos.flatMap(repo => [
+            "https://cdn.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://fastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://gcore.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://testingcf.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://originfastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://quantil.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://jsdelivr.b-cdn.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://unpkg.com/@arcade-v/" + repo + "/" + swfPath,
+            "https://esm.sh/@arcade-v/" + repo + "/" + swfPath
+        ]),
+
+        "https://raw.githubusercontent.com/arcade-v/flash/main/" + swfPath,
+        "https://raw.githack.com/arcade-v/flash/main/" + swfPath,
+        "https://cdn.statically.io/gh/arcade-v/flash/" + swfPath
+    ];
+
+    function showError(message) {
+        document.getElementById("error").textContent = message;
+    }
+
+    function clearError() {
+        document.getElementById("error").textContent = "";
+    }
+
+    function logFailure(type, url, error) {
+        console.warn("[" + type + "] Source failed:", url, error);
+    }
+
+    async function runFallback(sources, loader, type) {
+        const attempted = new Set();
+
+        for (const url of sources) {
+            if (attempted.has(url)) continue;
+            attempted.add(url);
+
+            console.log("[" + type + "] Trying:", url);
+
+            try {
+                const result = await Promise.race([
+                    loader(url),
+                    new Promise((_, reject) =>
+                        setTimeout(
+                            () => reject(new Error("Source timeout")),
+                            FALLBACK_TIMEOUT
+                        )
+                    )
+                ]);
+
+                console.log("[" + type + "] Loaded:", url);
+
+                return result;
+
+            } catch (error) {
+                logFailure(type, url, error);
+            }
+        }
+
+        throw new Error(
+            type + ": All " + attempted.size + " sources failed."
+        );
+    }
+
+    let player = null;
+    let swfBlobURL = null;
+
+    function loadRuffleScript(url) {
+        return new Promise((resolve, reject) => {
+            const script = document.createElement("script");
+
+            script.src = url;
+            script.async = true;
+
+            script.onload = () => {
+                if (window.RufflePlayer?.newest) {
+                    resolve();
+                } else {
+                    reject(new Error("RufflePlayer API unavailable"));
+                }
+            };
+
+            script.onerror = () => {
+                script.remove();
+                reject(new Error("Script loading failed"));
+            };
+
+            document.head.appendChild(script);
+        });
+    }
+
+    async function initializeRuffle() {
+        try {
+            await runFallback(
+                ruffleSources,
+                loadRuffleScript,
+                "Ruffle"
+            );
+
+            const ruffle = window.RufflePlayer.newest();
+
+            ruffle.config = {
+                ...ruffle.config,
+                backgroundColor: null,
+                wmode: "transparent"
+            };
+
+            player = ruffle.createPlayer();
+
+            player.id = "player";
+            player.style.width = "100%";
+            player.style.height = "100%";
+            player.style.background = "transparent";
+            player.style.backgroundColor = "transparent";
+
+            document.getElementById("ruffle").appendChild(player);
+
+            clearError();
+
+            await loadSWF();
+
+        } catch (error) {
+            console.error(error);
+            showError("Unable to initialize Ruffle. All sources failed.");
+        }
+    }
+
+    async function fetchSWF(url) {
+        const controller = new AbortController();
+
+        const timeout = setTimeout(
+            () => controller.abort(),
+            FALLBACK_TIMEOUT
+        );
+
+        try {
+            const response = await fetch(url, {
+                cache: "no-store",
+                signal: controller.signal
+            });
+
+            if (!response.ok) {
+                throw new Error("HTTP " + response.status);
+            }
+
+            const blob = await response.blob();
+
+            if (!blob.size) {
+                throw new Error("Empty SWF file");
+            }
+
+            const header = await blob.slice(0, 3).text();
+
+            if (!["FWS", "CWS", "ZWS"].includes(header)) {
+                throw new Error("Invalid SWF signature: " + header);
+            }
+
+            return blob;
+
+        } finally {
+            clearTimeout(timeout);
+        }
+    }
+
+    async function loadSWF() {
+        try {
+            const blob = await runFallback(
+                swfSources,
+                fetchSWF,
+                "SWF"
+            );
+
+            if (swfBlobURL) {
+                URL.revokeObjectURL(swfBlobURL);
+            }
+
+            swfBlobURL = URL.createObjectURL(blob);
+
+            await player.load(swfBlobURL);
+
+            clearError();
+
+            console.log("SWF loaded successfully.");
+
+        } catch (error) {
+            console.error(error);
+
+            showError(
+                "Unable to load SWF. All sources failed. Check the console."
+            );
+        }
+    }
+
+    initializeRuffle();
+
+    window.addEventListener("beforeunload", () => {
+        if (swfBlobURL) {
+            URL.revokeObjectURL(swfBlobURL);
+        }
+    });
+    </script>
+</body>
+</html>
