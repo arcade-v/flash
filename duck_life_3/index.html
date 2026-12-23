@@ -8,43 +8,46 @@
         box-sizing: border-box;
     }
 
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    background: transparent !important;
-}
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent !important;
+        background-color: transparent !important;
+    }
 
-#ruffle,
-#player,
-ruffle-player,
-ruffle-embed,
-ruffle-object {
-    background: transparent !important;
-    background-color: transparent !important;
-}
+    #ruffle,
+    #player,
+    ruffle-player,
+    ruffle-embed,
+    ruffle-object {
+        background: transparent !important;
+        background-color: transparent !important;
+    }
 
-#ruffle {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+    #ruffle {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
 
-#player {
-    display: block;
-    width: 100%;
-    height: 100%;
-    max-width: 100%;
-    max-height: 100%;
-    overflow: hidden;
-}
+    #player {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        overflow: hidden;
+        background: transparent !important;
+    }
 
     #error {
         position: fixed;
@@ -57,6 +60,7 @@ ruffle-object {
         text-align: center;
         padding: 20px;
         pointer-events: none;
+        background: transparent !important;
     }
     </style>
 </head>
@@ -124,37 +128,39 @@ ruffle-object {
 
     const swfPath = "duck_life_3/duck-life-3.swf";
 
-const swfRepos = [
-    "arcade_v_games_ruffle",
-    "arcade_v_games_ruffle_2",
-    "arcade_v_games_ruffle_3",
-    "arcade_v_games_ruffle_4",
-    "arcade_v_games_ruffle_5"
-];
+    const swfRepos = [
+        "arcade_v_games_ruffle",
+        "arcade_v_games_ruffle_2",
+        "arcade_v_games_ruffle_3",
+        "arcade_v_games_ruffle_4",
+        "arcade_v_games_ruffle_5"
+    ];
 
-const swfSources = [
-    "https://cdn.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://fastly.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://gcore.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://testingcf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://originfastlycf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://quantil.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
-    "https://jsdelivr.b-cdn.net/gh/arcade-v/flash/" + swfPath,
-    ...swfRepos.flatMap(repo => [
-        "https://cdn.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://fastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://gcore.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://testingcf.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://originfastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://quantil.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://jsdelivr.b-cdn.net/npm/@arcade-v/" + repo + "/" + swfPath,
-        "https://unpkg.com/@arcade-v/" + repo + "/" + swfPath,
-        "https://esm.sh/@arcade-v/" + repo + "/" + swfPath
-    ]),
-    "https://raw.githubusercontent.com/arcade-v/flash/main/" + swfPath,
-    "https://raw.githack.com/arcade-v/flash/main/" + swfPath,
-    "https://cdn.statically.io/gh/arcade-v/flash/" + swfPath
-];
+    const swfSources = [
+        "https://cdn.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://fastly.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://gcore.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://testingcf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://originfastlycf.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://quantil.jsdelivr.net/gh/arcade-v/flash/" + swfPath,
+        "https://jsdelivr.b-cdn.net/gh/arcade-v/flash/" + swfPath,
+
+        ...swfRepos.flatMap(repo => [
+            "https://cdn.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://fastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://gcore.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://testingcf.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://originfastly.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://quantil.jsdelivr.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://jsdelivr.b-cdn.net/npm/@arcade-v/" + repo + "/" + swfPath,
+            "https://unpkg.com/@arcade-v/" + repo + "/" + swfPath,
+            "https://esm.sh/@arcade-v/" + repo + "/" + swfPath
+        ]),
+
+        "https://raw.githubusercontent.com/arcade-v/flash/main/" + swfPath,
+        "https://raw.githack.com/arcade-v/flash/main/" + swfPath,
+        "https://cdn.statically.io/gh/arcade-v/flash/" + swfPath
+    ];
 
     function showError(message) {
         document.getElementById("error").textContent = message;
@@ -237,18 +243,21 @@ const swfSources = [
                 "Ruffle"
             );
 
-const ruffle = window.RufflePlayer.newest();
+            const ruffle = window.RufflePlayer.newest();
 
-ruffle.config = {
-    backgroundColor: null,
-    wmode: "transparent",
-    ...ruffle.config
-};
+            ruffle.config = {
+                ...ruffle.config,
+                backgroundColor: null,
+                wmode: "transparent"
+            };
+
             player = ruffle.createPlayer();
 
             player.id = "player";
             player.style.width = "100%";
             player.style.height = "100%";
+            player.style.background = "transparent";
+            player.style.backgroundColor = "transparent";
 
             document.getElementById("ruffle").appendChild(player);
 
@@ -329,6 +338,7 @@ ruffle.config = {
     }
 
     initializeRuffle();
+
     window.addEventListener("beforeunload", () => {
         if (swfBlobURL) {
             URL.revokeObjectURL(swfBlobURL);
