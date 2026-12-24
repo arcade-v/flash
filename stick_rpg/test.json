@@ -1,0 +1,6021 @@
+[
+    {
+        "title": "Request a Feature",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/apps/request.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/apps/request.html",
+        "category": [
+            "Uncategorized"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Random Game",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/apps/random.png",
+        "url": "",
+        "category": [
+            "Uncategorized"
+        ],
+        "action": "random"
+    },
+    {
+        "title": "Undertale REVENGE OF THE FINAL HOPES AND DREAMS OF ALL OF THE MONSTER KIND",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/2_player_battle.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/2_player_battle.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Fighting",
+            "Multi Player"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "20 Minutes Till Dawn",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/20_minutes_till_dawn.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/20_minutes_till_dawn/index.html",
+        "category": [
+            "2D",
+            "Bullet Heaven",
+            "Shoot 'Em Up",
+            "New",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "2048",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/2048.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/2048.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Puzzle",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "2Doom",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/2doom.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/2doom/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "3Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/3dash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/3dash/index.html",
+        "category": [
+            "3D",
+            "Rhythm",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "99 Nights In The Forest",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/99_nights_in_the_forest.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/99_nights_in_the_forest/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "A Dance of Fire And Ice",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/a_dance_of_fire_and_ice.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/a_dance_of_fire_and_ice/index.html",
+        "category": [
+            "2D",
+            "New",
+            "One Button",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "A Koopa’s Revenge",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/a_koopas_revenge.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/a_koopas_revenge/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "A Koopa’s Revenge 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/a_koopas_revenge_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/a_koopas_revenge_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "A Plumber For All Seasons",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/aplummerforallseasons.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/a_plummer_for_all_seasons/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Achievement Unlocked 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/achievement_unlocked_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/achievement_unlocked_1/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Achievement Unlocked 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/achievement_unlocked_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/achievement_unlocked_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Achievement Unlocked 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/achievement_unlocked_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/achievement_unlocked_3/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Advent Neon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/advent_neon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/advent_neon/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "AdVenture Capitalist",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/adventure_capitalist.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/adventure_capitalist/index.html",
+        "category": [
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Age of War",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/age_of_war.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/age_of_war/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Age of War 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/age_of_war_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/age_of_war_2/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ]
+    },
+   {
+        "title": "Alcatraz",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/alcatraz.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/alcatraz/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "New",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Alien Hominid",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/alien_hominid.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/ailen_hominid/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Shooter",
+            "Shoot 'Em Up",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Alien vs Predator",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/alien_vs_predator.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/alien_vs_predator/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "Aliens Eradication",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/aliens_eradication.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@latest/aliens_eradication/index.html",
+        "category": [
+            "3D",
+            "Horror",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Among Us",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/among_us.webp",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/among_us.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "Multi Player"
+        ]
+    },
+    {
+        "title": "Ancient Aliens",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ancient_aliens.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom/ancient_aliens/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Angry Birds",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/angry_birds.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/angry_birds/index.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+   {
+        "title": "Angry Birds 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/angry_birds_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/angry_birds_2/index.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Angry Birds Space",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/angry_birds_space.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/angry_birds_space/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Animdustry",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/animdustry.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/animdustry.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "Bullet Hell"
+        ]
+    },
+   {
+        "title": "Antonblast",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/anton_blast.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/anton_blast/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Appel",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/appel.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/appel.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Arena",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/arena.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/arena.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Fighting",
+
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Arrow Gaem",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/arrow_gaem.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/arrow_gaem.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ]
+    },
+    {
+        "title": "Asteroids",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/asteroids.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/asteroids.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Awesome Tanks",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/awesome_tanks.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/awesome_tanks/index.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Awesome Tanks 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/awesome_tanks_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/awesome_tanks_2/index.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Flash"
+        ]
+    },
+  {
+        "title": "B3313",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/b3313.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/b3313/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Horror",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Bacon May Die",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bacon_may_die.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/bacon_may_die/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Fighting"
+        ]
+    },
+    {
+        "title": "Bad Piggies",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bad_piggies.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bad_piggies/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "Bad Ice Cream",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bad_ice_cream.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/bad_ice_cream/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Flash",
+            "Puzzle",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Bad Ice Cream 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bad_ice_cream_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/bad_ice_cream_2/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Flash",
+            "Puzzle",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Bad Ice Cream 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bad_ice_cream_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/bad_ice_cream_3/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Flash",
+            "Puzzle",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Bad Time Simulator",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bad_time_simulator.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/bad_time_simulator/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+  {
+        "title": "Balatro",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/balatro.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/balatro/index.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Baldi’s Basics",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/baldi.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/baldi/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Baseball Bros",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/baseball_bros.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/baseball_bros/index.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Basket Bros",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/basketbros.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/basket_bros.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Basketball Stars",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/basketballstars.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/basketball_stars.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Sports"
+        ]
+    },
+    {
+        "title": "Battle Mage",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/battle_mage.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/battlemage.html",
+        "category": [
+            "2D",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Bendy & The Ink Machine",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bendy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/bendy/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Big Ice Tower Tiny Square",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/big_ice_tower_tiny_square.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/big_ice_tower_tiny_square/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Big Tower Tiny Square 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/big_tower_tiny_square_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/big_tower_tiny_square_2/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Bitlife",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bitlife.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/bitlife/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Simulation",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Block Blast",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/blockblast.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/block_blast.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Puzzle",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Blood",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/blood.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/blood/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Bloons Tower Defence 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloons_td_1.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloons_td_1/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Bloons Tower Defence 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloons_td_2.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloons_td_2/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Bloons Tower Defence 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloons_td_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloons_td_3/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Bloons Tower Defence 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloons_td_4.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloons_td_4/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Bloons Tower Defence 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloons_td_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloons_td_5/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Tower Defence",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Bloxorz",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bloxorz.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/bloxorz/index.html",
+        "category": [
+            "3D",
+            "Isometric",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Brotato",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/brotato.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2@main/brotato/index.html",
+        "category": [
+            "2D",
+            "Shoot 'Em Up",
+            "Shooter",
+            "Bullet Heaven"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Buckshot Roulette",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/buckshot_roulette.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/buckshot_roulette/index.html",
+        "category": [
+            "3D",
+            "Puzzle",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Bullet Train",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bullet_train.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/bullet_train/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Bullet Train 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/bullet_train_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/bullet_train_2/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Burgertime",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/burgertime.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/burgertime/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Burrito Bison",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/burrito_bison.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/burrito_bison/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Burrito Bison Revenge",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/burrito_bison_revenge.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/burrito_bison_revenge/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Cactus Mccoy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cactus_mcoy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/cactus_mccoy/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Cactus Mccoy 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cactus_mccoy_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/cactus_mccoy_2/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Candy Clicker",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/candy_clicker.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/candy_clicker.html",
+        "category": [
+            "2D",
+            "Idle"
+        ]
+    },
+    {
+        "title": "Candy Crush",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/candy_crush.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/candy_crush.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "Candy Grabber",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/candy_grabber.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/candy_grabber.html",
+        "category": [
+            "2D",
+            "One Button",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Captain Toad World",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/captain_toad_world.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/captain_toad_world/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Carving Jack-O-Lanterns",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/carving_jack_o_lanterns.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/carving_jack_o_lanterns.html",
+        "category": [
+            "2D",
+            "Point & Click"
+        ]
+    },
+    {
+        "title": "Castlevania",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania_2/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Metroidvania",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania_3/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_castlevania.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/super_castlevania/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania_64/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania Aria of Sorrow",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_sorrow.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania_sorrow/index.html",
+        "category": [
+            "2D",
+            "Retro",
+           "Metroidvania",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania Circle of the Moon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_moon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/castlevania_moon/index.html",
+        "category": [
+            "2D",
+            "Retro",
+           "Metroidvania",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Castlevania Harmony of Dissonance",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_dissonance.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/castlevania_dissonance/index.html",
+        "category": [
+            "2D",
+            "Retro",
+           "Metroidvania",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Castlevania Order of Ecclesia",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_ecclesia.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/castlevania_ecclesia/index.html",
+        "category": [
+            "2D",
+            "Retro",
+           "Metroidvania",
+            "Platformer"
+        ]
+    },
+  {
+        "title": "Castlevania Portrait of Ruin",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/castlevania_ruin.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/castlevania_ruin/index.html",
+        "category": [
+            "2D",
+            "Retro",
+           "Metroidvania",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Cat Clicker!",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cat_clicker.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/cat_clicker.html",
+        "category": [
+            "2D",
+            "Idle"
+        ]
+    },
+    {
+        "title": "CaTRL",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/catrl.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/catrl/index.html",
+        "category": [
+            "2D",
+            "Retro"
+        ]
+    },
+  {
+        "title": "Cave Story",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cave_story.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/cave_story/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Metroidvania",
+            "Platformer"
+        ]
+    },
+  {
+        "title": "Celeste",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/celeste.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/celeste/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Platformer"
+        ]
+    },
+  {
+        "title": "Celeste Mario's Zap & Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_zap_&_dash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_zap_&_dash/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+  {
+        "title": "Cell Machine",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cell_machine.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/cell_machine/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Centipede",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Centipede.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/centipede.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Chess",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/chess.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/chess.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Chessmo",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/chessmo.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp@main/chessmo.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle"
+        ]
+    },
+ {
+        "title": "ClockTower",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/clocktower.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/clocktower/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Horror"
+        ]
+    },
+    {
+        "title": "Connect 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/connect_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/connect_4.html",
+        "category": [
+            "2D",
+           "Sports",
+            "Multi Player",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Cookie Clicker",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cookieclicker.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/cookie_clicker.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Crazy Cattle 3D",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/crazy_cattle_3D.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/crazy_cattle_3d/index.html",
+        "category": [
+            "3D",
+            "Multi Player"
+        ]
+    },
+    {
+        "title": "Crossy Road",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/crossy_road.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/crossy_road/index.html",
+        "category": [
+            "3D",
+            "Popular",
+            "Isometric",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "CUBES",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/CUBES.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/CUBES.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Cut The Rope",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cut_the_rope.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/cut_the_rope.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Cyber Switch",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/cyber_switch.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/cyber_switch.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Deadtree Defender",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dead_tree_defender.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/dead_tree_defender/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Tower Defence"
+        ]
+    },
+    {
+        "title": "Defender",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/defender.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/defender.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Deltarune",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/deltarune.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/deltarune/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Deltarune Scampton The Great",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/scampton.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/scampton/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+   {
+        "title": "Deltarune A Different Snowgrave",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/a_different_snowgrave.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/a_different_snowgrave.html",
+        "category": [
+            "2D",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+
+    {
+        "title": "Deltatraveler",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/deltatraveler.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity@main/deltatraveler/index.html",
+        "category": [
+            "2D",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Dig Dug",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dig_dug.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/dig_dug.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Dino Game",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dino_game.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/dino_game.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Doki Doki Literature Club",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doki_doki_literature_club.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/doki_doki_literature_club/index.html",
+        "category": [
+            "2D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Donkey Kong",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/donkey_kong.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/donkey_kong.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Doodle God",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doodle_god.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/doodle_god/index.html",
+        "category": [
+           "2D",
+           "Flash",
+           "Simulation",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "Doodle God 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doodle_god_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/doodle_god_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Simulation",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "Doom",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doom.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/doom/index.html",
+        "category": [
+            "3D",
+            "Popular",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Doom 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doom_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/doom_2/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Doom 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doom_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/doom_64/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Doom Lawn Of The Dead",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lawn_of_the_dead.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/lawn_of_the_dead/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Doom RPG",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/doom_rpg.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/doom_rpg/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "RPG",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Dreamazon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dreamazon.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/dreamazon.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Drift Boss",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/driftboss.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript@main/drift_boss/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Sports",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Drift Hunters",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/drift_hunters.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2@main/drift_hunters/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Sports",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Drive Mad",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/drive_mad.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/drive_mad/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Sports",
+            "Mobile",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Hunt",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_hunt.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/duck_hunt.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Duck Life 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/duck_life_1/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Simulation",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Life 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/duck_life_2/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Simulation",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Life 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/duck_life_3/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Simulation",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Life 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_4.avif",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/duck_life_4/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Simulation",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Life Space",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2@main/duck_life_6/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Simulation",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Duck Life Treasure Hunt",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/duck_life_treasure_hunt.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/duck_life_treasure_hunt/index.html",
+        "category": [
+            "Platformer",
+            "2D",
+            "Simulation",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Dune",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dune.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/dune.html",
+        "category": [
+            "2D",
+           "One Button",
+           "Mobile"
+
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Dungeon Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dungeon_dash.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/dungeon_dash.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "DUNGEONS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dungeons.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/DUNGEONS.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Dunk Shot",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/dunk_shot.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/dunk_shot.html",
+        "category": [
+            "2D",
+            "Sports",
+            "One Button",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "E.T",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/e_t.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/e_t/index.html",
+        "category": [
+            "2D",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Earthbound",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/earthbound.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/earthbound/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Retro"
+        ]
+    },
+    {
+        "title": "EarthBound Beginnings",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/earthbound_beginnings.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/earthbound_beginnings/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Eat The Level",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/eat_the_level.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/eat_the_level.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ecco The Dolphin",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ecco_the_dolphin.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/ecco_the_dolphin/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Effing Machines",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/effing_machines.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/effing_machines/index.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Tower Defence",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+  {
+        "title": "Effing Worms",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/effing_worms.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/effing_worms/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+  {
+        "title": "Effing Zombies",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/effing_zombies.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/effing_zombies/index.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Egg dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/egg_dash.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/egg_dash.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "One Button",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Elemental Ultra",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/elementalultra.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/elementalultra.html",
+        "category": [
+            "2D",
+           "Simulation",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Escape Road",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/escape_road.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/escape_road/index.html",
+        "category": [
+            "3D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Escape Road 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/escape_road_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/escape_road_2.html",
+        "category": [
+            "3D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Escape Road 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/escape_road_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/escape_road_3/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "F Zero",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/f_zero.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/f_zero/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fallout",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fallout.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/fallout.html",
+        "category": [
+            "2D",
+            "Isometric",
+            "RPG"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Famidash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/famidash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2@main/famidash/index.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "Platformer",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fancy Pants Adventure",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fancy_pants.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/fancy_pants_adventure_1/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Feed and Grow Fish",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/feed_&_grow_fish.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/feed_and_grow_fish/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Mobile",
+            "Simulation"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fill",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fill.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/fill_1.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fill 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fill_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/fill_2.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fill Infinite",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fill_infinite.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/fill_infinite.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fireboy And Water Girl 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fireboy_and_watergirl_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/fire_boy_and_water_girl_1/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fireboy And Water Girl 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fireboy_and_watergirl_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/fire_boy_and_water_girl_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fish Run 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fish_run_2.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/fish_run_2.html",
+        "category": [
+            "2D",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+
+    {
+        "title": "Five Nights At Candy's 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnac_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/c1/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Candy's 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnac_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/c2/index.html",
+        "category": [
+            "2D",
+           "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f1/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f2/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f3/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f4/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 4 Halloween",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_4_halloween.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f4-halloween/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f5/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/f6/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's Into The Pit",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_into_the_pit.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/fnaf_into_the_pit/index.html",
+        "category": [
+            "2D",
+            "Horror",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Five Nights At Freddy's Shooter",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_shooter.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/fnaf_shooter/index.html",
+        "category": [
+            "2D",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+	{
+        "title": "Five Nights At Freddy's Ultimate Custom night",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_ucn.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/fucn/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Five Nights At Freddy's World",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fnaf_world.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/clickteam/fw/index.html",
+        "category": [
+            "2D",
+            "RPG"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Five Nights at Frickbear’s",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/frickbears.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/frickbears/index.html",
+        "category": [
+            "2D",
+            "Point & Click"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Five Nights at Frickbear’s 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/frickbears_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/frickbears_2/index.html",
+        "category": [
+            "2D",
+            "Point & Click"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Five Nights at Frickbear’s 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/frickbears_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/frickbears_3/index.html",
+        "category": [
+            "2D",
+            "Point & Click"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Flappy Bird",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/flappy-bird.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/flappybird.html",
+        "category": [
+            "Popular",
+            "2D",
+            "One Button",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Flappy Switch",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/flappy_switch.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/flappy_switch.html",
+        "category": [
+            "2D",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Football Bros",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/football_bros.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/football_bros/index.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fridayfunk/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin B-Sides",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_b_sides.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/bside/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Hit Single Real",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_hit_single.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf/hits/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Indie Cross",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_indie_cross.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnfmods/indie/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Mid-Fight Masses",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_mid_fight_masses.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/sarventes/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Neo",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_neo.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/neo/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Soft",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_soft.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/die/soft/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs Chara",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_chara.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/chara/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs FNAF",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_fnaf.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/fnaf1/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs FNAF 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_fnaf_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/fnaf2/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs FNAF 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_fnaf_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/fnaf-3/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs Herobrine",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_herobrine.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/herobrine/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+
+    {
+        "title": "Friday Night Funkin Vs. Hex",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_hex.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/hex/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs. Miku",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_miku.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/miku/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs. Sonic.Exe",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_sonicexe.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/sonic-exe-4/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs. Tricky",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_tricky.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/die/tricky/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs. Whitty",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_whitty.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods/whitty/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Friday Night Funkin Vs Zardy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/FNF_v_zardy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/fnf-mods@main/zardy/index.html",
+        "category": [
+            "2D",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Frogger",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/frogger.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/frogger.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Frozen Tower",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/frozen_tower.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/frozen_tower.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Fruit Ninja",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/fruitninja.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/fruitninja.html",
+        "category": [
+            "3D",
+            "One Button",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Galaga",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/galaga.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/galaga.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Geometry Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/geometry_dash.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/geometry_dash.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "Mobile",
+           "One Button",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Geometry Rash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/geometry_rash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/geometry_rash/index.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "New",
+           "One Button",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Geometry Wave",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/geometry_wave.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/geometry_wave.html",
+        "category": [
+            "2D",
+           "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Getaway Shootout",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/getaway_shootout.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/getaway_shootout/index.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Shooter",
+            "Popular"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Getting Over It",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/getting_over_it.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/getting_over_it.html",
+        "category": [
+            "2D",
+            "Multi Player",
+           "One Button",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ghost",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ghost.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/ghost.html",
+        "category": [
+            "2D",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ghosts And Goblins",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ghosts_and_goblins.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/ghosts_and_goblins/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ghouls And Ghosts",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ghouls_and_ghosts.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/ghouls_and_ghosts/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Gladihoppers",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/gladihoppers.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity@main/gladihoppers/index.html",
+        "category": [
+           "3D",
+           "Mobile",
+           "Sports",
+           "Popular"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "GoldenEye 007",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/golden_eye.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/golden_eye/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Golf Islands",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/golf_island.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/golf_islands.html",
+        "category": [
+            "2D",
+            "Isometric",
+            "Puzzle",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Good Boy Galaxy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/good_boy_galaxy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/good_boy_galaxy/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Plaformer",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Gotta Go Fax",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/gotta_go_fax.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/gotta_go_fax.html",
+        "category": [
+            "3D",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Granny",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/granny.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/granny_1/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Granny 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/granny_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/granny_3/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Grapple pig",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/grapple_pig.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/grapple_pig.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Grump's Dream Course",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/grumps_dream_course.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/grumps_dream_course/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Simulation",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Gun Mayhem Redux",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/gun_mayhem_redux.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/gun_mayhem_redux/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Flash",
+            "Platformer",
+            "Multi Player",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Gyruss",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/gyruss.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/gyruss.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Half Life",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/half_life.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/half_life/index.html",
+        "category": [
+            "3D",
+            "FPS",
+            "Shooter",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Halloween Clicker",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/halloween_clicker.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/halloween_clicker.html",
+        "category": [
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Happy Wheels",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/happy_wheels.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/happy_wheels/index.html",
+        "category": [
+            "Popular",
+            "2D",
+           "Mobile",
+            "Platformer",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "HEX",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/hex.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/hex.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Hollow Knight",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/hollow_knight.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/hollow_knight/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Metroidvania",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Hop Frenzy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/hop_frenzy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/hop_frenzy.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "House Of Hazards",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/house-of-hazards.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/house_of_hazards/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Multi Player",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "I WANNA BE THE GUY",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/i_wanna_be_the_guy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/i_wanna_be_the_guy/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Idle Breakout",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/idle-breakout.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/idle_breakout/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Idle Dice",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/idle_dice.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/idle_dice/index.html",
+        "category": [
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+
+    {
+        "title": "Impossible Ball Game 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Impossible_Ball_Game_3.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/Impossible_Ball_Game_3.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Iron Lung",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/iron_lung.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/iron_lung/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Iron Snout",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/iron_snout.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/iron_snout/index.html",
+        "category": [
+            "2D",
+            "Fighting"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Jacksmith",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/jack_smith.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/jack_smith/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+  {
+        "title": "Jelly Mario",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/jelly_mario.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/jelly_mario/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Jetpack Fox",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/jetpack_fox.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/jetpack_fox.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Jetpack Joyride",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/jetpack_joyride.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/jetpack_joyride/index.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "One Button",
+            "Popular"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Joust",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/joust.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/joust.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Just Shapes & Beats",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/just_shapes_and_beats.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/just_shapes_and_beats/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Bullet Hell",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kaboom Cavern",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kaboom_cavern.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/kaboom_cavern.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Karate Bros",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/karate_bros.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/karate_bros/index.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kirby_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/kirby_64/index.html",
+        "category": [
+            "3D",
+            "Horror",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby and The Amazing Mirror",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/kirby_mirror.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/kirby_mirror/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Kirby's Dream Course",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kirbys_dream_course.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/kirbys_dream_course/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Simulation",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby’s Dream Land",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kirby_dream_land.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/kirby_dream_land/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby’s Dream Land 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kirby_dream_land_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/kirby_dream_land_3/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby Squeak Squad",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/kirby_squad.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/kirby_squad/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kirby Super Star Ultra",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kirby_star_ultra.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/kirby_star_ultra/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Kitten Cannon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/kitten_cannon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/kitten_cannon/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Laser Connect!",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/laser_connect.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/laser_connect.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Learn To fly",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/learn_to_fly.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/learn_to_fly/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Learn To fly 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/learn_to_fly_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/learn_to_fly_3/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Learn To fly Idle",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/learn_to_fly_idle.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/learn_to_fly_idle/index.html",
+        "category": [
+            "2D",
+            "Idle",
+            "Puzzle",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "LEGO Star Wars",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lego_star_wars.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/lego_star_wars/index.html",
+        "category": [
+            "3D",
+            "Puzzle",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Lemon Maze",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lemon_maze.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/lemon_maze.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Lemonoids",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lemonoids.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/lemonoids.html",
+        "category": [
+            "2D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Lemonoids Halloween",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lemonoids_halloween.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/lemonoids_halloween.html",
+        "category": [
+            "2D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Line Rider",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/line_rider.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/line_rider/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Level Devil",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/level_devil.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/level_devil/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Plaformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "LSD Dream Emulator",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lsd_dream_emulator.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/lsd_dream_emulator/index.html",
+        "category": [
+            "3D",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Magic Cat Academy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/magic_cat_academy.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/magic_cat_academy.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mallard Madness",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mallard_madness.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/mallard_madness_1.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mallard Madness 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mallard_madness_2.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/mallard_madness_2.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario & Luigi Bowser's Inside Story",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_&_luigi_inside.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_&_luigi_inside/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario & Luigi Partners In Time",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_&_luigi_time.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_&_luigi_time/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario & Luigi Superstar Saga",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_&_luigi_saga.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_&_luigi_saga/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario Bros Classic",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_bros_classic.webp",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/mario_bros.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Mario Combat",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_combat.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/mario_combat/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Fighting",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario Kart 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_kart_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_kart_64/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Sports",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario Kart DS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_kart_ds.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mario_kart_ds/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Sports",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mario Kart Super Circuit",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mario_kart_super_circuit.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/mario_kart_super_circuit/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Sports",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Meat Boy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/meat_boy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/super_meat_boy/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Mega Man",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+  {
+        "title": "Mega Man 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_2/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+ {
+        "title": "Mega Man 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_3/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+{
+        "title": "Mega Man 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@5dd7227/games/mega_man_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_4/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+{
+        "title": "Mega Man 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_5/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+{
+        "title": "Mega Man 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_6/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+{
+        "title": "Mega Man 7",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_7.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mega_man_7/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+{
+        "title": "Mega Man 8",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_8.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mega_man_8/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_x/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_x_2/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/mega_man_x_3/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mega_man_x_4/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mega_man_x_5/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mega Man X 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mega_man_x_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mega_man_x_6/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Melon Sandbox",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/melon_sandbox.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/melon_sandbox/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Simulation"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Metal Sonic Hyperdrive",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/metal_sonic_hyperdrive.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/metal_sonic_hyperdrive/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Metroid Fusion",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/metroid_fusion.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/metroid_fusion/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Metroidvania",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Metroid Prime Hunters",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/metroid_prime_hunters.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/metroid_prime_hunters/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Metroidvania",
+            "FPS",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Metroid Zero Mission",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/metroid_zero_mission.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/metroid_zero_mission/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Metroidvania",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Minecraft 1.8",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Minecraft.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/minecraft_1.8/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Multi Player"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Minecraft 1.12",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Minecraft.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/minecraft_1.12/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Multi Player"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Minecraft 26.2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Minecraft.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/minecraft_26/index.html",
+        "category": [
+            "3D",
+            "Popular"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Miner Cat 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/miner_cat.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/miner_cat.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Miner Cat 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/miner_cat_2.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/miner_cat_2.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Miner Cat 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/miner_cat_3.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/miner_cat_3.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Miner Cat 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/miner_cat_4.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/miner_cat_4.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Minesweeper",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/minesweeper.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/google_minesweeper.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Minesweeper Plus",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/minesweeper_plus.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/minesweeper_plus/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "MIRRФЯЯIM",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/MIRRФЯЯIM.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/MIRRФЯЯIM.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Monkey Mart",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/monkey_mart.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/monkey_mart/index.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "Popular"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Monster Miners",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/monster_miners.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/monster_miners.html",
+        "category": [
+            "2D",
+           "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Mortal Kombat",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mortal_kombat.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mortal_kombat/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Mortal Kombat 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mortal_kombat_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mortal_kombat_2/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Mortal Kombat 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mortal_kombat_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mortal_kombat_3/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Mortal Kombat 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mortal_kombat_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/mortal_kombat_4/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Mother 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mother_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/mother_3/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Mother Load",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/mother_load.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/mother_load/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "MotoX3m",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/moto_x3m.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/motox3m.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "MotoX3m Spooky Land",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/moto_x3m_spooky.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/motox3m_spooky.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ms Pac Man",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ms_pac_man.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/ms_pacman.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+  {
+        "title": "Murder",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/murder.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/murder/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "MyHouse",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/myhouse.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/myhouse/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Puzzle",
+            "Horror",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "MyHouse X Lawn Of The Dead",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/lawn_of_the_dead_myhouse.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom@main/lawn_of_the_dead_myhouse/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Puzzle",
+            "Horror",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "N-gon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/n_gon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/n_gon/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Nectarland",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/nectorland.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/nectarland.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Neon Foosball",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/neon_foosball.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/neon_foosball.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Neon switch",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/neon_switch.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/neon_switch_1.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Neon switch 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/neon_switch_2.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/neon_switch_2.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "New Super Mario Bros DS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/new_super_mario.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/new_super_mario/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "New Super Mario Land",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/new_super_mario_land.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/new_super_mario_land/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Platformer",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Newer Super Mario Bros DS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/newer_super_mario.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/newer_super_mario/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Nitro Car",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/nitro_car.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/nitro_car/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Nova craft",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/nova_craft.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/nova_craft/index.html",
+        "category": [
+            "2D",
+            "Simulation",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Octa",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/octa.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/octa.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Odd Bot Out",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/odd_bot_out.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/odd_bot_out/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Oh, Flip!",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/oh_flip.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/oh_flip/index.html",
+        "category": [
+            "2D",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "One Night As Freddy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/one_night_as_freddy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/one_night_as_freddy/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "One Shot",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/one_shot.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/one_shot/index.html",
+        "category": [
+            "2D",
+            "New",
+            "RPG",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Operius",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/operius.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/operius.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ore Miner",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ore_miner.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/ore_miner.html",
+        "category": [
+            "2D",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ovo",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ovo.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/ovo/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Pac Man",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pacman.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/pacman.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Pac Xon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pac_xon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/pac_xon/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Papa Louie",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa_louie.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/papa_louie_1/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa Louie 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa_louie_2.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/papa_louie_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa Louie 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa_louie_3.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/papa_louie_3/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Bakeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_bakeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_bakeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Burgeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_burgeria.jfif",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_burgeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Cheeseria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_cheeseria.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_cheeseria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Cupcakeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_cupcakeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_cupcakeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Donuteria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_donuteria.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_donuteria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Freezeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_freezeria.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_freezeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Hotdogeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_hotdogeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_hotdogeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Pancakeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_pancakeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_pancakeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Pastaria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_pastaria.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_pastaria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Pizzeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_pizzeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_pizzeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Scooperia",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_scooperia.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_scooperia/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Sushiria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_sushiria.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_sushiria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Taco Mia",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_taco_mia.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_taco_mia/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Papa’s Wingeria",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/papa's_wingeria.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/papa\\'s_wingeria/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Paper.io",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/paper_io.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/paper_io/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Multi Player",
+            "One Button"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Paper Minecraft",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/paper_minecraft.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/paper_minecraft.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Perfect Dark",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/perfect_dark.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/perfect_dark/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Phantom Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/phantom_dash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/phantom_dash.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Pig dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pig_dash.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/pig_dash.html",
+        "category": [
+            "2D",
+            "One Button",
+            "Rhythm",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Pineapple Pursuit",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pineapple_pursuit.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/pineapple_pursuit.html",
+        "category": [
+            "2D",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Pineapple Pursuit 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pineapple_pursuit_2.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/pineapple_pursuit_2.html",
+        "category": [
+            "2D",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Pixel Gun 3D",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pixel_gun_3d.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/pixel_gun_3d/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "New",
+            "Multi Player",
+            "Shooter",
+            "FPS"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Pixel Shooter",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pixelshooter.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/pixel_shooter.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Multi Player",
+            "Shooter",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Pizza Tower",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pizza_tower.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/pizza_tower/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "New",
+            "Retro",
+            "Plaformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Plague Inc",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/plague_inc.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/plague_inc/index.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Simulation"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Plants Vs Zombies",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/PVZ.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2@main/pvz/index.html",
+        "category": [
+            "2D",
+            "Tower Defence",
+            "Mobile",
+            "Flash"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Plants Vs Zombies DS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pvz_ds.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/pvz_ds/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Tower Defence"        ]
+    },
+    {
+        "title": "Pokemon Black",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_black.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/pokemon/black/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Black 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_black_2.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@latest/pokemon/black_2/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Diamond",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_diamond.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/diamond/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Emerald",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_emerald.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/emerald/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Fire Red",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/pokemon_fire_red.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/fire_red/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Heart Gold",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_heart_gold.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/pokemon/heart_gold/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Leaf Green",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_leaf_green.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/leaf_green/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Pearl",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_pearl.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/pokemon/pearl/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Platinum",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_platinum.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/platinum/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Ruby",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_ruby.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/ruby/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Sapphire",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_sapphire.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/sapphire/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Soul Silver",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/pokemon_soul_silver.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/soul_silver/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon Sword And Shield GBA",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/pokemon_sword_and_shield_gba.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/pokemon/sword_and_shield_gba/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "RPG"
+        ]
+    },
+   {
+        "title": "Pokemon Unbound",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_unbound.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/pokemon/unbound/index.html",
+        "category": [
+           "2D",
+           "Retro",
+           "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon White",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images@main/games/pokemon_white.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/pokemon/white/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Pokemon White 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pokemon_white_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/pokemon/white_2/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Polar Panic",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/polar_panic.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/polar_panic.html",
+        "category": [
+            "2D"
+        ]
+    },
+    {
+        "title": "Polytrack",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/polytrack.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/poly_track/index.html",
+        "category": [
+            "3D",
+           "Popular",
+            "Sports"
+        ]
+    },
+    {
+        "title": "Pong",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pong.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/pong.html",
+        "category": [
+            "2D",
+            "Sports",
+           "One Button",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Poor Bunny",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/poor_bunny.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/poor_bunny/index.html",
+        "category": [
+           "2D",
+           "Multi Player",
+           "Mobile",
+           "Platfomer"
+        ]
+    },
+    {
+        "title": "Pop The Lock",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/pop-the-lock.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/pop-the-lock.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Puzzle",
+            "One Button",
+            "Mobile"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Portal Flash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/portal_flash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/portal_flash/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Q*bert",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/qbert.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/qbert.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Raft Wars",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/raft_wars.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/raft_wars/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Raft Wars 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/raft_wars_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/raft_wars_2/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Recoil",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/recoil.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/recoil/index.html",
+        "category": [
+            "3D",
+           "Popular",
+           "Puzzle",
+           "New",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Red Ball 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/red_ball_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/red_ball_4/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Platformer",
+            "Flash"
+        ]
+    },
+   {
+        "title": "REKKR",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/rekkr.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom/rekkr/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "Resident Evil",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/resident_evil.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/resident_evil/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Horror"
+        ]
+    },
+  {
+        "title": "Resident Evil 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/resident_evil_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/resident_evil_3/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Horror"
+        ]
+    },
+    {
+        "title": "Retro Bowl",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/retro_bowl.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/retro_bowl/index.html",
+        "category": [
+            "2D",
+           "Popular",
+           "Retro",
+           "Mobile",
+            "Sports"
+        ]
+    },
+    {
+        "title": "Retro Bowl College",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/retro_bowl_college.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/retro_bowl_college/index.html",
+        "category": [
+            "2D",
+           "Retro",
+           "Mobile",
+           "Sports"
+        ]
+    },
+    {
+        "title": "Riddle School",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_school_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_school_1/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle School 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_school_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_school_2/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle School 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_school_3.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_school_3/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle School 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_school_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_school_4/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle School 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_school_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_school_5/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle Transfer 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_transfer_1.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_transfer_1/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Riddle Transfer 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/riddle_transfer_2.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/riddle_transfer_2/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Ring Peril",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ring_peril.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/ring_peril.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ]
+    },
+   {
+        "title": "Road of the Dead",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/road_of_the_dead.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/road_of_the_dead/index.html",
+        "category": [
+            "2D",
+           "Horror",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Rooftop Snipers",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/rooftop_snipers.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/rooftop_snipers/index.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Fighting",
+            "Shooter",
+            "Popular"
+        ]
+    },
+    {
+        "title": "Rotational",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/rotational.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/Rotational.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Rubber Bandit",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/rubber_bandit.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/rubber_bandit.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Run",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/run.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/run_1/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Run 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/run_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/run_2/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Run 3 Flash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/run_3_flash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/run_3_flash/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Run 3 Scratch",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/run_3_scratch.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/run_3_scratch.html",
+        "category": [
+            "3D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Run 3 Turbowarp",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/run_3_turbowarp.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/run_3_turbowarp.html",
+        "category": [
+            "3D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Sandtrix",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sandtrix.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/sandtrix.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Scramble",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/scramble.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/scramble.html",
+        "category": [
+            "2D",
+            "Shooter",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Scribblenauts",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/scribble_nauts.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/scribble_nauts/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Puzzle",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Shape Smasher",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/shapesmasher.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/shapesmasher.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Slender",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/slender.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/slender/index.html",
+        "category": [
+            "3D",
+            "Puzzle",
+            "Horror"
+        ]
+    },
+    {
+        "title": "Slime Rancher",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/slime_rancher.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity2/slime_rancher/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Simulation"
+        ]
+    },
+    {
+        "title": "Slime Smash Ultimate",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/slime_smash.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/slime_smash_ultimate.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Sling Drift",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sling_drift.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/sling_drift.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Mobile",
+            "One Button"
+        ]
+    },
+    {
+        "title": "Slope",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/slope.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/slope/index.html",
+        "category": [
+            "Popular",
+            "3D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Smash Karts",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/smash_cars.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/smash_cars/index.html",
+        "category": [
+            "Popular",
+            "Multi Player",
+            "3D",
+            "New",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Snail Bob 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_1/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_3/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_4/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_5/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_6/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 7",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_7.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_7/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snail Bob 8",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snail_bob_8.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/snail_bob_8/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Snake",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snake.avif",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/snake.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Retro"
+        ]
+    },
+   {
+        "title": "Snake.io",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/snake_io.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/snake_io/index.html",
+        "category": [
+            "2D",
+            "Popular"
+        ]
+    },
+    {
+        "title": "Sonic 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_1.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/sonic_1/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/sonic_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/sonic_3/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Advance",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_advance.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_advance/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Advance 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_advance_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_advance_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Advance 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_advance_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_advance_3/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Battle",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_battle.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_battle/index.html",
+        "category": [
+            "3D",
+            "Fighting",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic CD",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_cd.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/sonic_cd/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Hellfire Saga",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_hellfire_saga.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_hellfire_saga/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+   {
+        "title": "Sonic Mania",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_mania.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/sonic_mania/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic R",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_r.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/sonic_r/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Sports",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Sonic Robo Blast 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_robo_blast_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/sonic_robo_blast_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+  {
+        "title": "Sonic.exe",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sonic_exe.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/sonic_exe/index.html",
+        "category": [
+           "2D",
+           "Platformer",
+           "Horror",
+           "Retro"
+        ]
+    },
+
+    {
+        "title": "Space Frenzy",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/space_frenzy.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/space_frenzy.html",
+        "category": [
+            "2D",
+            "One Button"
+        ]
+    },
+    {
+        "title": "Space Invaders",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/space_invaders.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/space-invaders/index.html",
+        "category": [
+            "2D",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Space Spam",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/space_spam.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/space_spam.html",
+        "category": [
+            "2D"        ]
+    },
+    {
+        "title": "Spooky Dash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/spooky_dash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/spooky_dash.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Rhythm"
+        ]
+    },
+    {
+        "title": "Sprunki",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sprunki.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/sprunki.html",
+        "category": [
+            "2D",
+            "Rhythm",
+            "Horror"
+        ]
+    },
+   {
+        "title": "Spyro The Dragon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/spyro.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/spyro/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Retro",
+            "Platfomer"
+        ]
+    },
+    {
+        "title": "Stack",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/stack.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/stack.html",
+        "category": [
+            "3D",
+            "Puzzle",
+            "Mobile",
+            "One Button"
+        ]
+    },
+   {
+        "title": "Star Fox",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/star_fox.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/star_fox/index.html",
+        "category": [
+            "3D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "Star Fox 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/star_fox_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/star_fox_2/index.html",
+        "category": [
+            "3D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "Star Fox 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/star_fox_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/star_fox_64/index.html",
+        "category": [
+            "3D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+
+
+    {
+        "title": "Star Seeker",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/star_seeker.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/star_seeker.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Stardew Valley",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/stardew_valley.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/stardew_valley/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Simulation"
+        ]
+    },
+    {
+        "title": "Starlight",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/starlight.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/starlight.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Stick RPG",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/stick_rpg.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/stick_rpg/index.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Stick With It",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/stick_with_it.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/stick_with_it.html",
+        "category": [
+            "2D",
+            "Mobile",
+            "One Button",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Stickman Hook",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/stickmanhook.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/stickman_hook.html",
+        "category": [
+            "2D",
+            "One Button",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Strange Aeons",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/strange_aeons.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom/strange_aeons/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Strike force Heroes 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/strike_force_heroes.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/strike_force_heroes/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Strike force Heroes 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/strike_force_heroes_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/strike_force_heroes_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Strike force Heroes 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/strike_force_heroes_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/strike_force_heroes_3/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Submersible",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/submersible.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/submersible.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Subway Surfers",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/subway_surfer.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity@main/subway_surfers/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Mobile",
+            "Popular"
+        ]
+    },
+    {
+        "title": "Sugar Sugar",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/sugar_sugar.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/sugar_sugar/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Flash"
+        ]
+    },
+    {
+        "title": "Suika Game",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/suika_game.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/suika_game.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Mobile",
+            "One Button"
+        ]
+    },
+
+    {
+        "title": "Super Liquid Soccer",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_liquid_soccer.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/super_liquid_soccer/index.html",
+        "category": [
+            "3D",
+            "Sports"
+        ]
+    },
+    {
+        "title": "Super Mario 63",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/SuperMario63.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/super-mario-63/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Super Mario 64",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_64.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/super_mario_64/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Popular",
+            "Retro"
+        ]
+    },
+   {
+        "title": "Super Mario 64 DS",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_64_ds.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/super_mario_64_ds/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+ {
+        "title": "Super Mario 64 Liminal Dream",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/liminal_dream.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/liminal_dream/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Horror",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Super Mario All Stars",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/marioallstars.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/mario_all_stars/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mario Bros 3 Mix",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_3_mix.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/super_mario_3_mix/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mario Bros Astral World",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_bros_astral_world.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/super_mario_bros_astral_world/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mario Crossover",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_crossover.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/super_mario_crossover/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mario Kart",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_kart.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/super_mario_kart/index.html",
+        "category": [
+            "3D",
+            "Retro",
+            "Sports"
+        ]
+    },
+   {
+        "title": "Super Mario Maker",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mario_maker.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2@main/super_mario_maker/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Popular",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mario World",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/marioworld.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/super_mario_world/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Popular",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Mariomon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_mariomon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2/super_mariomon/index.html",
+        "category": [
+            "2D",
+            "New",
+            "Retro",
+            "RPG"
+        ]
+    },
+
+    {
+        "title": "Super Metroid",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_metroid.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/super_metroid/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Metroidvania",
+            "Retro",
+            "Shooter",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Super Smash Flash",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Super_Smash_Flash.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/super_smash_flash/index.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Flash",
+            "Fighting"
+
+        ]
+    },
+    {
+        "title": "Super Smash Flash 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/super_smash_flash_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/super_smash_flash_2/index.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Flash",
+            "Popular",
+            "Fighting"
+        ]
+    },
+    {
+        "title": "Survival Race",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/survival_race.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity@latest/survival_race/index.html",
+        "category": [
+            "3D",
+            "Sports",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Swing Copters",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/swing_copters.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/swing_copters.html",
+        "category": [
+            "2D",
+            "One Button",
+            "Mobile"
+        ]
+    },
+   {
+        "title": "Tasty Planet",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tasty_planet.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/tasty_planet/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+   {
+        "title": "Tasty Planet DinoTime",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tasty_planet_dinotime.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/tasty_planet_dinotime/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+   {
+        "title": "Team Fortress",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/team_fortress.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2@main/team_fortress/index.html",
+        "category": [
+            "3D",
+            "Popular",
+            "Retro",
+            "Shooter",
+            "FPS",
+            "Multi Player"
+        ]
+    },
+    {
+        "title": "Terminus",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/terminus.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/terminus.html",
+        "category": [
+            "2D",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Tetris",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tetris.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp2/tetris/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Popular",
+            "Retro"
+        ]
+    },
+    {
+        "title": "THE ????? LOOP",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/THE_______LOOP.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/THE_______LOOP.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "The Adventures of Square",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_adventures_of_square.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gzdoom/the_adventures_of_square/index.html",
+        "category": [
+            "3D",
+            "New",
+            "Retro",
+            "FPS",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "The Binding of Isaac Demo",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/isaac.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/isaac/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+  {
+        "title": "The Binding of Isaac Wrath of the Lamb",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/isaac_lamb.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/isaac_lamb/index.html",
+        "category": [
+            "2D",
+            "Flash"
+        ]
+    },
+  {
+        "title": "The Henry Stickmin Collection",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/henry_stickmen_collection.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/henry_stickmen_collection/index.html",
+        "category": [
+            "2D",
+            "Point & Click",
+            "Flash"
+        ]
+    },
+    {
+        "title": "The Impossible Quiz",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quiz.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quiz/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Impossible Quiz 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quiz_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quiz_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Impossible Quiz book 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quiz_book_1.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quiz_book_1/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Impossible Quiz book 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quiz_book_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quiz_book_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Impossible Quiz book 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quiz_book_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quiz_book_3/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Impossible Quizmas",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/impossible_quizmas.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_impossible_quizmas/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Puzzle"
+        ]
+    },
+  {
+        "title": "The Legend of Zelda",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zelda.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/zelda/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+ {
+        "title": "The Legend of Zelda 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zelda_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/zelda_2/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+{
+        "title": "The Legend of Zelda 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zelda_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/zelda_3/index.html",
+        "category": [
+            "2D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "The Legend of Zelda Majora's Mask",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/majoras_mask.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/majoras_mask/index.html",
+        "category": [
+            "3D",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "The Legend of Zelda Ocarina of Time",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ocarina.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/ocarina/index.html",
+        "category": [
+            "3D",
+            "Platformer",
+            "Retro"
+        ]
+    },
+    {
+        "title": "The Loop",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_loop.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/the_loop.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "The Man From The Window",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_man_from_the_window.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/the_man_from_the_window/index.html",
+        "category": [
+            "3D",
+            "Horror"
+        ]
+    },
+
+    {
+        "title": "The Rotation Principle",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_rotation_principle.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/the_rotation_principle.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "The Second Loop",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_second_loop.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/the_second_loop.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "The Visitor",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/the_visitor.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/the_visitor/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Point & Click"
+        ]
+    },
+    {
+        "title": "The World's Hardest Game",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/worlds_hardest_game.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/world\\'s_hardest_game/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "The World's Hardest Game 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/worlds_hardest_game_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/world\\'s_hardest_game_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "The World's Hardest Game 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/worlds_hardest_game_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/world\\'s_hardest_game_3/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "They Are Coming",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/they_are_coming.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/they_are_coming/index.html",
+        "category": [
+            "2D",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Tic Tac Toe",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tic_tac_toe.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/tic_tac_toe.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+   {
+        "title": "Tiny Fishing",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tiny_fishing.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/javascript/refs/heads/main/tiny_fishing.html",
+        "category": [
+            "2D",
+            "Popular"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Toilet Paper Hoarder",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/toilet_paper_hoarder.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/toilet_paper_hoarder.html",
+        "category": [
+            "2D",
+           "One Button",
+            "Idle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Tomb of The Mask",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tombofthemask.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/tomb_of_the_mask.html",
+        "category": [
+            "Popular",
+            "2D",
+            "Mobile",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Tunnel Rush",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/tunnelrush.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity/tunnel_rush/index.html",
+        "category": [
+            "Popular",
+            "3D"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Ultrakill",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/ultrakill.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/unity@main/ultrakill/index.html",
+        "category": [
+            "3D",
+            "FPS",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Undertale",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/under_tale.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/undertale/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+   {
+        "title": "Undertale 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/undertale_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/undertale_2/index.html",
+        "category": [
+            "2D",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Undertale Yellow",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/undertale_yellow.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/gamemaker/undertale_yellow/index.html",
+        "category": [
+            "2D",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+   {
+        "title": "Undertale Last Breath",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/undertale_last_breath.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/undertale_last_breath/index.html",
+        "category": [
+            "2D",
+            "Bullet Hell",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Unfair Mario",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/unfair_mario.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/unfair_mario/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+   {
+        "title": "Unicycle Hero",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/unicycle_hero.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript2/unicycle_hero/index.html",
+        "category": [
+            "2D",
+            "Sports",
+            "Mobile"
+        ]
+    },
+    {
+        "title": "Uno",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/uno.png",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/uno.html",
+        "category": [
+            "2D",
+            "Puzzle"
+        ]
+    },
+  {
+        "title": "Vampire Survivors",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vampire_survivors.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vampire_survivors/index.html",
+        "category": [
+            "2D",
+            "Bullet Heaven",
+            "Retro"
+        ]
+    },
+    {
+        "title": "Vectoid 3D Tower Defence",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vectoid_3d_td.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/vectoid_TD_3D.html",
+        "category": [
+            "3D",
+           "Isometric",
+            "Tower Defence"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vex 1",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_1.webp",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/vex_1/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Vex 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_2.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/vex_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Vex 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vex_3/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vex 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vex_5/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vex 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_6.jpeg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vex_6/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vex 7",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_7.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vex_7/index.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vex 8",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vex_8.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/vex_8/index.html",
+        "category": [
+            "2D",
+            "Popular",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Vib Ribbon",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/vib_ribbon.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2@main/vib_ribbon/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Rhythm"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "WarioWare",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wario_ware.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/wario_ware/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "WarioWare D.I.Y.",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wario_ware_DIY.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs@main/wario_ware_DIY/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Puzzle"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Wheely",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_1/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 3",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_3.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_3/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 4",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_4.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_4/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 5",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_5.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_5/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 6",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_6.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_6/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 7",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_7.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_7/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Wheely 8",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wheely_8.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wheely_8/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Puzzle"
+        ]
+    },
+   {
+        "title": "WITCH",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/witch.svg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/witch.html",
+        "category": [
+            "2D",
+            "RPG",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Witching Hour",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/witching_hour.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/turbowarp/witching_hour.html",
+        "category": [
+            "2D",
+            "Platformer"
+        ]
+    },
+    {
+        "title": "Wonderputt",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/Wonderputt.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/wonderputt/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Isometric",
+            "Puzzle",
+            "Mobile",
+            "Sports"
+        ]
+    },
+    {
+        "title": "Wrestle Bros",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/wrestle_bros.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/wrestle_bros/index.html",
+        "category": [
+            "2D",
+            "Fighting",
+            "Sports"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Yohoho.io",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/yohoho_io.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/yohoho_io/index.html",
+        "category": [
+            "2D",
+            "Multi Player"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Yume Nikki",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/yume_nikki.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/yume_nikki/index.html",
+        "category": [
+            "2D",
+            "RPG"
+        ]
+    },
+    {
+        "title": "Zenith",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zenith.svg",
+        "url": "https://raw.githubusercontent.com/arcade-v/turbowarp/refs/heads/main/zenith.html",
+        "category": [
+            "2D",
+            "Multi Player",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Zombie Rush",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zombie_rush.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript/zombie_rush/index.html",
+        "category": [
+            "2D",
+            "Bullet Heaven",
+            "Shooter"
+        ]
+    },
+   {
+        "title": "Zombies Ate My Neighbors",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zombies_ate_my_neighbors.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs/zombies_ate_my_neighbors/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Shoot 'Em Up",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Zombotron",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zombotron.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/zombotron/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Zombotron 2",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zombotron_2.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash/zombotron_2/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "Platformer",
+            "Shooter"
+        ]
+    },
+    {
+        "title": "Zoop!",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zoop.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2@main/zoop/index.html",
+        "category": [
+            "2D",
+            "Puzzle",
+            "Retro"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Zrist",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zrist.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/javascript@main/zrist.html",
+        "category": [
+            "2D",
+            "One Button",
+            "Platformer"
+        ],
+        "mode": "A"
+    },
+    {
+        "title": "Zuma",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zuma.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/flash@main/zuma/index.html",
+        "category": [
+            "2D",
+            "Flash",
+            "One Button",
+            "Mobile",
+            "Puzzle"
+        ]
+    },
+    {
+        "title": "Zuma’s Revenge",
+        "image": "https://cdn.jsdelivr.net/gh/arcade-v/images/games/zumas_revenge.png",
+        "url": "https://cdn.jsdelivr.net/gh/arcade-v/emulatorjs2@main/zumas_revenge/index.html",
+        "category": [
+            "2D",
+            "Retro",
+            "Mobile",
+            "Puzzle"
+        ]
+    }
+]
